@@ -95,6 +95,11 @@
     <loc>http://localhost:1313/tt-ru/categories/</loc>
     <xhtml:link
                 rel="alternate"
+                hreflang="tt-ru"
+                href="http://localhost:1313/tt-ru/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="en-us"
                 href="http://localhost:1313/categories/"
                 />
@@ -102,11 +107,6 @@
                 rel="alternate"
                 hreflang="ru-ru"
                 href="http://localhost:1313/ru-ru/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="tt-ru"
-                href="http://localhost:1313/tt-ru/categories/"
                 />
   </url><url>
     <loc>http://localhost:1313/tt-ru/tags/</loc>
