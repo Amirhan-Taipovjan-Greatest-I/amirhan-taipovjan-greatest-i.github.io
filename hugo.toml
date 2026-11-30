@@ -55,7 +55,7 @@ url = "/index.xml"
 name = "key"
 url = "https://github.com/Amirhan-Taipovjan-Greatest-I/amirhan-taipovjan-greatest-i.github.io"
 
-defaultContentLanguage = "ru-RU"
+defaultContentLanguage = "ru-ru"
 [Languages]
 ############################## English language ################################
 [Languages.en-us]
