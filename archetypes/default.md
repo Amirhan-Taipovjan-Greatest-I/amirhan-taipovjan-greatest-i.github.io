@@ -1,8 +1,8 @@
 ---
-title:
+title: {{ replace .File.ContentBaseName `-` ` ` | title }}
 date: {{ .Date }}
 draft: true
-description:
+description: Ja nider.
 isStarred: false
 exclude_from_rss: false
 ---
